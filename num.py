@@ -39,3 +39,5 @@ def calculator():
 
 if __name__ == "__main__":
     calculator()
+
+# This code defines a simple calculator that can perform basic arithmetic operations: addition, subtraction, multiplication, and division. The user is prompted to select an operation and input two numbers, and the result is displayed accordingly. The division function includes error handling for division by zero.
